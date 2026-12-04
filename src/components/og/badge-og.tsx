@@ -66,7 +66,7 @@ export function BadgeOg({ badge, badgeImage, badgeDims }: BadgeOgProps) {
                 letterSpacing: "-0.3px",
               }}
             >
-              Markdown Badgesa
+              Markdown Badges
             </span>
           </div>
           <span style={{ color: MUTED, fontSize: 16 }}>
