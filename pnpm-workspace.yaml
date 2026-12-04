@@ -10,3 +10,6 @@ ignoredBuiltDependencies:
 # Remove once @vercel/og is upgraded.
 overrides:
   "@vercel/og>sharp": ^0.35.5
+  # Security: same-major patches for transitive deps not yet bumped upstream.
+  "@vercel/routing-utils>path-to-regexp": ^6.3.0
+  "execa>cross-spawn": ^7.1.0
