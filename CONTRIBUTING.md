@@ -15,6 +15,16 @@ Below you can see a quick guide:
 
 Most badges are synced weekly from [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges) into `data/badges.upstream.json`. **Do not edit `data/badges.upstream.json` by hand**, it is overwritten by every sync. `data/badges.json` is a gitignored build artifact. Badges owned by this project live in `data/badges.custom.json` and are merged on top of the synced ones (a custom badge with the same `id` or `url` replaces the upstream one).
 
+### Which badges are accepted
+
+markdown-badges is a library meant to be useful to many developers, so a new badge (or badge request) should meet these guidelines:
+
+- **No self-promotion**: the request comes from a user of the project, not from its author or maintainers.
+- **Recognition**: the project is listed in [Simple Icons](https://simpleicons.org/), **or** its repository has at least **1,000 GitHub stars**.
+- **Relevance**: the project is actively maintained, or is a well-established standard or tool with lasting use.
+
+Requests that don't meet them will be closed.
+
 You can create new badges directly on the official [shields.io](https://shields.io/badges) site by following their documentation.  
 When you have created your personalized badge and want it to be added to the badge library, follow these steps below
 
