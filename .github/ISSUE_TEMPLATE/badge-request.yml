@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Before opening a request, search for the badge on [markdown-badges.vercel.app](https://markdown-badges.vercel.app/badges). Want to add it yourself? See [How to add a new badge](https://github.com/GFrancV/markdown-badges/blob/main/CONTRIBUTING.md#how-to-add-a-new-badge).
+        Before opening a request, search for the badge on [markdown-badges.vercel.app](https://markdown-badges.vercel.app/badges) and check that it meets the [acceptance guidelines](https://github.com/GFrancV/markdown-badges/blob/main/CONTRIBUTING.md#which-badges-are-accepted) (no self-promotion). Want to add it yourself? See [How to add a new badge](https://github.com/GFrancV/markdown-badges/blob/main/CONTRIBUTING.md#how-to-add-a-new-badge).
   - type: input
     id: name
     attributes:
