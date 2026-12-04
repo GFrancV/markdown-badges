@@ -4,3 +4,9 @@ onlyBuiltDependencies:
 ignoredBuiltDependencies:
   - msw
   - sharp
+
+# Security (sharp < 0.35.5: libvips/libheif/librsvg CVEs). @vercel/og 1.0.x breaks
+# in Node ESM ("Dynamic require of fs"), so stay on 0.11.1 and force sharp.
+# Remove once @vercel/og is upgraded.
+overrides:
+  "@vercel/og>sharp": ^0.35.5
