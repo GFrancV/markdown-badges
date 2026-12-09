@@ -408,6 +408,15 @@
     ]
   },
   {
+    "id": "librewolf",
+    "name": "LibreWolf",
+    "url": "https://img.shields.io/badge/LibreWolf-%2300ACFF.svg?style=for-the-badge&logo=librewolf&logoColor=white",
+    "markdown": "![Badge Name](https://img.shields.io/badge/LibreWolf-%2300ACFF.svg?style=for-the-badge&logo=librewolf&logoColor=white)",
+    "categories": [
+      "Browsers"
+    ]
+  },
+  {
     "id": "opera",
     "name": "Opera",
     "url": "https://img.shields.io/badge/Opera-%23FF1B2D.svg?style=for-the-badge&logo=Opera&logoColor=white",
@@ -1770,6 +1779,15 @@
     "markdown": "![W3 Schools](https://img.shields.io/badge/W3%20Schools-%2304AA6D.svg?style=for-the-badge&logo=w3schools&logoColor=white)",
     "categories": [
       "Education"
+    ]
+  },
+  {
+    "id": "afdian",
+    "name": "Afdian",
+    "url": "https://img.shields.io/badge/afdian-%23946CE6.svg?style=for-the-badge&logo=afdian&logoColor=white",
+    "markdown": "![Afdian](https://img.shields.io/badge/afdian-%23946CE6.svg?style=for-the-badge&logo=afdian&logoColor=white)",
+    "categories": [
+      "Funding"
     ]
   },
   {
