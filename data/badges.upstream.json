@@ -411,7 +411,7 @@
     "id": "librewolf",
     "name": "LibreWolf",
     "url": "https://img.shields.io/badge/LibreWolf-%2300ACFF.svg?style=for-the-badge&logo=librewolf&logoColor=white",
-    "markdown": "![Badge Name](https://img.shields.io/badge/LibreWolf-%2300ACFF.svg?style=for-the-badge&logo=librewolf&logoColor=white)",
+    "markdown": "![LibreWolf](https://img.shields.io/badge/LibreWolf-%2300ACFF.svg?style=for-the-badge&logo=librewolf&logoColor=white)",
     "categories": [
       "Browsers"
     ]
@@ -624,6 +624,15 @@
     "markdown": "![TravisCI](https://img.shields.io/badge/travis%20ci-%232B2F33.svg?style=for-the-badge&logo=travis&logoColor=white)",
     "categories": [
       "CI"
+    ]
+  },
+  {
+    "id": "argo-cd",
+    "name": "Argo CD",
+    "url": "https://img.shields.io/badge/Argo%20CD-%EF7B4D.svg?style=for-the-badge&logo=argo&logoColor=white",
+    "markdown": "![Argo CD](https://img.shields.io/badge/Argo%20CD-%EF7B4D.svg?style=for-the-badge&logo=argo&logoColor=white)",
+    "categories": [
+      "CD"
     ]
   },
   {
@@ -3287,6 +3296,15 @@
     "name": "Rails",
     "url": "https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white",
     "markdown": "![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white)",
+    "categories": [
+      "Backend"
+    ]
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "url": "https://img.shields.io/badge/rocket-%23D33847.svg?style=for-the-badge&logo=rocket&logoColor=white",
+    "markdown": "![Rocket](https://img.shields.io/badge/rocket-%23D33847.svg?style=for-the-badge&logo=rocket&logoColor=white)",
     "categories": [
       "Backend"
     ]
