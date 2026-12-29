@@ -816,6 +816,15 @@
     ]
   },
   {
+    "id": "nano",
+    "name": "Nano",
+    "url": "https://img.shields.io/badge/Nano-%23209CE9.svg?style=for-the-badge&logo=nano&logoColor=white",
+    "markdown": "![Nano](https://img.shields.io/badge/Nano-%23209CE9.svg?style=for-the-badge&logo=nano&logoColor=white)",
+    "categories": [
+      "Cryptocurrency"
+    ]
+  },
+  {
     "id": "polkadot",
     "name": "Polkadot",
     "url": "https://img.shields.io/badge/polkadot-%23E6007A.svg?style=for-the-badge&logo=polkadot&logoColor=white",
@@ -3310,6 +3319,15 @@
     ]
   },
   {
+    "id": "sinatra",
+    "name": "Sinatra",
+    "url": "https://img.shields.io/badge/sinatra-%23000000.svg?style=for-the-badge&logo=rubysinatra&logoColor=white",
+    "markdown": "![Sinatra](https://img.shields.io/badge/sinatra-%23000000.svg?style=for-the-badge&logo=rubysinatra&logoColor=white)",
+    "categories": [
+      "Backend"
+    ]
+  },
+  {
     "id": "spring",
     "name": "Spring",
     "url": "https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white",
@@ -5542,6 +5560,15 @@
     "name": "Raycast",
     "url": "https://img.shields.io/badge/raycast-%23FF6363?style=for-the-badge&logo=raycast&logoColor=F2F2F2",
     "markdown": "![Raycast](https://img.shields.io/badge/raycast-%23FF6363?style=for-the-badge&logo=raycast&logoColor=F2F2F2)",
+    "categories": [
+      "Other"
+    ]
+  },
+  {
+    "id": "rubocop",
+    "name": "RuboCop",
+    "url": "https://img.shields.io/badge/rubocop-%23000000.svg?style=for-the-badge&logo=rubocop&logoColor=white",
+    "markdown": "![RuboCop](https://img.shields.io/badge/rubocop-%23000000.svg?style=for-the-badge&logo=rubocop&logoColor=white)",
     "categories": [
       "Other"
     ]
